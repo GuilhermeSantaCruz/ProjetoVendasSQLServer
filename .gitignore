@@ -1,0 +1,30 @@
+
+# Configurações pessoais do VS Code
+.vscode/
+
+# Arquivos temporários e de sistema
+*.tmp
+*.temp
+*.log
+Thumbs.db
+.DS_Store
+
+# Arquivos temporários do SQL Server
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.ndf
+
+# Arquivos de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Pastas de cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Configurações locais
+*.user
+*.suo
